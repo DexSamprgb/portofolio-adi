@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portofolio — Supriadin Putra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Portofolio Supriadin Putra — Desain Grafis & Fotografi" />
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --glass: rgba(255,255,255,0.06);
+      --muted: #9aa4b2;
+      --accent1: linear-gradient(135deg,#7c3aed,#06b6d4);
+      --accent2: linear-gradient(135deg,#f97316,#ef4444);
+      --glass-border: rgba(255,255,255,0.04);
+      --radius: 16px;
+      font-family: 'Inter',system-ui,Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:radial-gradient(circle at 10% 10%, rgba(12,18,28,0.6), transparent 20%), linear-gradient(180deg,#071025 0%, #071827 100%);color:#e6eef8}
+    a{color:inherit}
+    .container{max-width:1100px;margin:40px auto;padding:28px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:14px;background:var(--accent1);display:flex;align-items:center;justify-content:center;font-weight:800}
+    h1{font-size:24px;margin:0}
+    p.lead{margin:2px 0 0;color:var(--muted);font-size:14px}
+
+    nav a{margin-left:14px;font-weight:600;color:var(--muted);text-decoration:none}
+    nav a:hover{color:#fff}
+
+    .hero{margin-top:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid var(--glass-border);padding:28px;border-radius:20px;display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:center}
+    .hero .bio h2{margin:0;font-size:28px}
+    .hero .bio p{color:var(--muted);line-height:1.5}
+    .cta{margin-top:18px;display:flex;gap:12px}
+    .btn{padding:10px 16px;border-radius:12px;font-weight:700;border:0;cursor:pointer}
+    .btn-primary{background:var(--accent1);color:#061223}
+    .btn-outline{background:transparent;border:1px solid var(--glass-border;color:var(--muted);color:var(--muted)}
+
+    .profile-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px;align-items:center;border:1px solid var(--glass-border)}
+    .avatar{width:160px;height:160px;border-radius:14px;background:linear-gradient(135deg,#a78bfa,#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#071227}
+    .meta{width:100%;font-size:14px;color:var(--muted)}
+
+    section{margin-top:26px}
+    h3{margin:0 0 12px 0;font-size:18px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+    .card{background:var(--card);border-radius:14px;padding:14px;border:1px solid var(--glass-border);box-shadow: 0 6px 20px rgba(2,6,23,0.6)}
+    .thumb{height:160px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
+    .tags{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+    .tag{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:999px;font-size:12px;color:var(--muted)}
+
+    .skills{display:flex;gap:12px;flex-wrap:wrap}
+    .skill-pill{background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:10px 12px;border-radius:12px;font-weight:600}
+
+    footer{margin-top:40px;color:var(--muted);text-align:center;font-size:13px}
+
+    /* Responsive */
+    @media(max-width:920px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .profile-card{order:-1}
+    }
+    @media(max-width:560px){
+      .grid{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start}
+    }
+
+    /* simple entrance animation */
+    .fade-in{opacity:0;transform:translateY(8px);animation:enter .7s ease forwards}
+    @keyframes enter{to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="fade-in">
+      <div class="brand">
+        <div class="logo">SP</div>
+        <div>
+          <h1>Supriadin Putra</h1>
+          <p class="lead">Siswa DKV — Desain Grafis & Fotografi</p>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#portfolio">Portofolio</a>
+        <a href="#about">Tentang</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero fade-in" style="animation-delay:0.05s">
+        <div class="bio">
+          <h2>Hai — saya Supriadin</h2>
+          <p>Saya adalah siswa SMKN 1 Dompu jurusan Desain Komunikasi Visual. Fokus pada desain grafis, pengolahan foto studio, dan konsep visual untuk keperluan publikasi. Saya tertarik bergabung dengan studio foto profesional untuk mengembangkan skill praktik studio dan retouch.</p>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="sandbox:/mnt/data/CV_Supriadin_Putra_Revisi.docx" download>Download CV</a>
+            <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hubungi Saya</button>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <div class="avatar">Foto</div>
+          <div style="width:100%" class="meta">
+            <div><strong>Nama:</strong> Supriadin Putra</div>
+            <div><strong>Telepon:</strong> 083129700724</div>
+            <div><strong>Email:</strong> kecedexxx@gmail.com</div>
+            <div><strong>Alamat:</strong> Saleko, Desa Sori Sakolo</div>
+          </div>
+        </aside>
+      </div>
+
+      <section id="portfolio" class="fade-in" style="animation-delay:0.12s">
+        <h3>Portofolio</h3>
+        <div class="grid">
+          <article class="card">
+            <div class="thumb">Preview — Mini Photo Series</div>
+            <h4 style="margin:10px 0 0 0">Mini Photo Series — Dinda Studio Mock</h4>
+            <p style="color:var(--muted);margin:6px 0 0 0;font-size:13px">Konsep pemotretan studio, layout album, dan retouch dasar.</p>
+            <div class="tags">
+              <span class="tag">Fotografi</span>
+              <span class="tag">Retouch</span>
+              <span class="tag">Layout</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">Preview — Poster Event</div>
+            <h4 style="margin:10px 0 0 0">Poster Event Sekolah</h4>
+            <p style="color:var(--muted);margin:6px 0 0 0;font-size:13px">Desain poster promosi acara sekolah dengan tipografi kuat.</p>
+            <div class="tags">
+              <span class="tag">Desain Grafis</span>
+              <span class="tag">Poster</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">Preview — UI Mockup</div>
+            <h4 style="margin:10px 0 0 0">UI Mockup — Aplikasi Galeri</h4>
+            <p style="color:var(--muted);margin:6px 0 0 0;font-size:13px">Wireframe dan mockup antarmuka galeri foto (konsep).</p>
+            <div class="tags">
+              <span class="tag">UI</span>
+              <span class="tag">Illustration</span>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="about" class="fade-in" style="animation-delay:0.18s">
+        <h3>Tentang & Keterampilan</h3>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:12px">
+          <div class="card" style="flex:1;min-width:240px">
+            <h4 style="margin:0 0 8px 0">Pendidikan</h4>
+            <p style="color:var(--muted);margin:0 0 6px 0">SMKN 1 DOMPU — Jurusan DKV (2021 – Sekarang)</p>
+            <h4 style="margin:12px 0 8px 0">Organisasi</h4>
+            <p style="color:var(--muted);margin:0">Tim Media Interaktif — Desainer Grafis (membuat materi publikasi sekolah)</p>
+          </div>
+
+          <div class="card" style="min-width:240px">
+            <h4 style="margin:0 0 8px 0">Keterampilan</h4>
+            <div class="skills">
+              <div class="skill-pill">Desain Grafis</div>
+              <div class="skill-pill">Adobe Photoshop / CorelDraw</div>
+              <div class="skill-pill">HTML (pemula)</div>
+              <div class="skill-pill">PHP (pemula)</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="fade-in" style="animation-delay:0.22s">
+        <h3>Kontak</h3>
+        <div class="card" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:12px">
+          <div style="flex:1;min-width:220px">
+            <p style="margin:0"><strong>Telepon:</strong> 083129700724</p>
+            <p style="margin:6px 0 0 0"><strong>Email:</strong> <a href="mailto:kecedexxx@gmail.com">kecedexxx@gmail.com</a></p>
+            <p style="margin:6px 0 0 0"><strong>Alamat:</strong> Saleko, Desa Sori Sakolo</p>
+          </div>
+          <div style="min-width:220px">
+            <form onsubmit="submitContact(event)">
+              <input name="name" placeholder="Nama" required style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--glass-border;background:transparent;color:inherit;margin-bottom:8px">
+              <input name="email" placeholder="Email" required style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--glass-border;background:transparent;color:inherit;margin-bottom:8px">
+              <textarea name="message" placeholder="Pesan singkat" required style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--glass-border;background:transparent;color:inherit;margin-bottom:8px"></textarea>
+              <button class="btn btn-primary" type="submit">Kirim Pesan</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        © 2025 Supriadin Putra — Built with ❤️
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Simple form handler (demo-only) — tidak mengirim ke server, cukup tampilkan notifikasi
+    function submitContact(e){
+      e.preventDefault();
+      alert('Terima kasih! Pesan Anda telah diterima (demo). Hubungi langsung lewat nomor atau email untuk respon cepat.');
+      e.target.reset();
+    }
+
+    // apply fade-in delays
+    document.querySelectorAll('.fade-in').forEach((el,i)=>{
+      el.style.animationDelay = (i*80)+'ms';
+    });
+  </script>
+</body>
+</html>
